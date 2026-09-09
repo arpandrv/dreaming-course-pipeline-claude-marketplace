@@ -1,0 +1,24 @@
+{
+  "name": "dreaming-course-pipeline-marketplace",
+  "owner": {
+    "name": "arpandrv",
+    "email": "nepalarpan61@gmail.com"
+  },
+  "description": "Marketplace for the Dreaming Course Pipeline plugin: lecturer-led, story-based lecture design.",
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "dreaming-course-pipeline",
+      "source": "./plugins/dreaming-course-pipeline",
+      "description": "Develop lectures from the lecturer's answers.",
+      "displayName": "Dreaming Course Pipeline",
+      "version": "0.2.0",
+      "author": {
+        "name": "Dreaming Course Pipeline contributors"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
