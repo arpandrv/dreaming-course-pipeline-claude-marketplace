@@ -8,7 +8,7 @@ No Python, dependency installation, PowerPoint, image tool, uploaded file, proje
 
 ## Conversation and evidence
 
-Ask one or two relevant questions at a time and wait. Reuse answers already supplied. Elicit learning goals, student misconceptions, troublesome shifts in understanding, prior knowledge and practical evidence of learning. Suggest threshold concepts tentatively; obtain the lecturer's view rather than deriving them automatically from slide headings. Do not manufacture lecturer answers.
+Follow the [main skill](../skills/dreaming-course/SKILL.md) for story planning, drafting, revision and output defaults. Ask one focused planning question per turn. Reuse answers already supplied. Elicit learning goals, student misconceptions, troublesome shifts in understanding, prior knowledge and practical evidence of learning. Suggest threshold concepts tentatively; obtain the lecturer's view rather than deriving them automatically from slide headings. Do not manufacture lecturer answers.
 
 Maintain a brief in conversation; if saving work is useful/requested, use teaching_brief.md. Distinguish lecturer statements, source evidence, design proposals and unresolved assumptions. Preserve supplied course requirements; proposed teaching activities are not changes to official outcomes or assessment. A short summary can invite correction without a separate approval ritual. Save only useful artifacts in the user's chosen workspace, not a compulsory numbered folder tree.
 
@@ -16,15 +16,11 @@ Uploads may inform scope, terminology, examples or constraints. Read only releva
 
 ## Outcomes and review
 
-Co-create the requested story, lecture plan, presenter script, student questions and activities. Read teaching-story.md when a narrative is being developed. A lecture may include multiple concepts and activities; do not force one story, a fixed frame count or a slide-insertion structure.
+Use the main skill and [writing guide](teaching-story.md) for stories, including when a lecturer invokes a helper directly. Deliver the agreed narrative with simple icon-style illustrations where available. Honour text-only and prompt-only requests. A correction to the prose calls for a revised scene in context. Revisit an existing illustration only if the change affects it.
 
-For collaborative story design, develop short provisional episodes and review them before advancing, maintaining the agreed continuous Living Story separately from pending changes. Reuse earlier contributions and seek closure at the requested scope. An explicit full-draft request can use a whole provisional draft instead; it is not automatically approved. Place, animal characters and group representation are options, not mandatory intake steps.
+Use the lecturer’s explicit request to determine whether to add teaching notes, activities or a slide deck. Use a reviewed slide plan for deck production and preserve existing sources.
 
-Present and revise in the same conversation. Approval of text is not permission to generate images, create a PPTX or edit supplied slides. If the lecturer already explicitly requested those outputs, continue only after the relevant content review; otherwise offer them without doing them. Prompt-only and text-only deliverables are complete products.
-
-Optional production uses agreed content, not pending episodes or unresolved revisions. If a preview of unfinished work is explicitly requested, label it as a partial draft. Illustrations and slide assembly must not invent the missing story or make new teaching decisions on behalf of participants.
-
-Original educational fiction is permitted and must be labelled, not passed off as authentic Dreaming or elders' testimony. Bundled stories remain optional attributed references. Packaging does not establish unrestricted rights. Do not invent ceremonies or imitate named Indigenous artists.
+Describe the provenance of original educational fiction accurately. Do not present it as an existing traditional story or an elder’s testimony. Bundled stories remain optional attributed references. Packaging does not establish unrestricted rights. Do not invent ceremonies or imitate named Indigenous artists.
 
 ## Optional helpers, not compulsory stages
 
@@ -32,7 +28,7 @@ Original educational fiction is permitted and must be labelled, not passed off a
 - dreaming-course-process: read/extract selected contextual files only.
 - dreaming-course-preflight: check the minimal tooling for a specific requested operation only.
 - dreaming-course-setup-project / organize: save/copy/classify selected materials when that is actually requested or needed.
-- dreaming-course-generate-images: illustrate approved scenes only when requested, then review/revise.
+- dreaming-course-generate-images: illustrate the story according to the main skill’s output defaults or the lecturer’s visual brief.
 - dreaming-course-build-pptx: build a requested standalone deck, or insert into existing slides only when explicitly selected.
 
 Return to the lecturer after each helper. No automatic subagent chain or new user-owned tasks. If delegation is explicitly requested and available, pass the bounded task, actual lecturer answers, uncertainties, artifact paths and absolute helper SKILL.md; never let a child invent approval or run unrelated stages.

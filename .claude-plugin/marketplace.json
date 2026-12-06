@@ -12,9 +12,9 @@
     {
       "name": "dreaming-course-pipeline",
       "source": "./plugins/dreaming-course-pipeline",
-      "description": "Develop lectures from the lecturer's answers.",
+      "description": "Build and revise teaching stories through a seven-step conversation. Use a named place, a shared metaphor and observable events to carry the lecturer’s chosen concepts.",
       "displayName": "Dreaming Course Pipeline",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "author": {
         "name": "Dreaming Course Pipeline contributors"
       },

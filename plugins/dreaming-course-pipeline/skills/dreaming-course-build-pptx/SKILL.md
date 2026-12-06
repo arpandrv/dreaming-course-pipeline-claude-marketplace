@@ -11,7 +11,7 @@ Use ../dreaming-course-preflight/SKILL.md only for the actual missing assembly/Q
 
 ## Choose the requested output, not the old workflow
 
-For a new lecture deck, create slide_plan.md from the reviewed lecture if not already present: complete slide order, titles, visible content, presenter notes, questions/answers and optional image IDs. Do not invent source anchors. Use python-pptx for editable text/layouts and embed accepted artwork only where planned. Preserve the full story and conceptual explanation; avoid recreating every slide as generated art.
+For a new lecture deck, create slide_plan.md from the reviewed lecture if not already present: slide order, titles, visible content and any agreed narration or image IDs. Include teaching commentary and student questions only if explicitly requested, outside the story. Do not invent source anchors. Use python-pptx for editable text/layouts and embed accepted artwork only where planned. Preserve the full agreed story and any separately requested explanation.
 
 For explicitly requested augmentation, inspect the actual source deck and approved insertion_plan.json. Run scripts/validate_insertions.py, then add reviewed insertion slides to a copied original using stable original slide identities. Preserve original order, notes, masters and relationships. Never infer augmentation merely because a deck was uploaded for context. Check round-trip feature fidelity; do not silently flatten editable originals. Multiple decks default to separate outputs unless merging is explicitly requested and supported. PDF original pages are non-editable images and must be disclosed as such.
 

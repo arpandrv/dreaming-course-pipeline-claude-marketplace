@@ -1,21 +1,17 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.2.0",
-  "description": "Lecturer-first story-led teaching design through questions and answers, with optional reference files, illustrations and PowerPoint output.",
+  "version": "0.5.0",
+  "description": "Build and revise teaching stories through a seven-step conversation. Use a named place, a shared metaphor and observable events to carry the lecturer’s chosen concepts.",
   "displayName": "Dreaming Course Pipeline",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
   },
   "keywords": [
-    "Lecturer-led questions and adaptive follow-up",
-    "Threshold concepts and student misconceptions",
-    "Optional files as teaching context",
-    "Collaborative lecture, story and activity design",
-    "Optional illustrations and PowerPoint export"
+    "teaching stories",
+    "metaphor",
+    "lecturer-led design",
+    "illustration",
+    "PowerPoint"
   ],
-  "skills": "./skills/",
-  "metadata": {
-    "longDescription": "Start a conversation about threshold concepts, misconceptions and learning goals. Co-create lectures, scripts and activities, or build a Living Story through short reviewed episodes and a meaningful ending. Files provide optional context; images and PowerPoints are optional requested outputs, not a mandatory slide pipeline.",
-    "defaultPrompt": "Use $dreaming-course to help me develop a lecture by asking about my students, their difficulties and the concepts I want them to understand. Files are optional context."
-  }
+  "skills": "./skills/"
 }

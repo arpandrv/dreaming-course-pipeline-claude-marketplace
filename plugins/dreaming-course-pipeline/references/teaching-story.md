@@ -1,79 +1,49 @@
-# Story-led teaching from a lecturer's answers
+# Build a story learners can return to
 
-## Establish the learning problem
+## Establish a learning landscape
 
-Use the lecturer's account of students' thinking, errors, prior knowledge and desired change. Optional materials can support factual detail but cannot replace those answers. A topic or slide heading is not itself a confirmed threshold concept. If the brief is unclear, ask the lecturer rather than reverse-engineering a concept from a deck.
+Use an overarching narrative to introduce learners to the course's ways of thinking and caring for learning. Give its key threshold concepts memorable places, relationships or events within a coherent landscape. The story can cover a course or process and grow as learners encounter more of it.
 
-Explain the mechanism learners need to grasp, and what evidence would show they grasp it. Choose an analogy by how its actions work, not shared words. Record story action -> academic operation and where the comparison breaks. "Cooperation" does not explain MVC; a loop is not automatically recursion.
+Set the Dreaming Story outside a fixed historical time. Name the lecturer’s chosen place in the prose. A feature they recognise there should change what a character can do. Use an unnamed or invented setting when the lecturer chooses one. An undated setting is enough; a stock ancient opening or ceremonial voice is unnecessary.
 
-## Co-create a Living Story
+Develop three connected choices with the lecturer: the kind of place, a shared metaphor that can hold several concepts, and animals whose responses express the people and learning behaviours in that environment. Reuse choices already supplied and offer concrete possibilities where helpful. Adapt the approach if the lecturer prefers other characters or a different setting.
 
-Start once there is enough teaching intent for the next meaningful decision; do not finish an exhaustive interview before writing anything. Default to building the story in short episodes with the lecturer. If they explicitly request a complete draft, supply a clearly provisional whole draft using supplied constraints and labelled assumptions, then invite revision. A detailed brief avoids repeated questions but is not itself agreement to every new story choice.
+Follow the dialogue and plan checkpoint in the skill before writing a full story. These construction examples support the lecturer's choices; they do not authorise selecting a river, tree, cast or teaching goal on the lecturer's behalf. Explain the purpose of each new step briefly and wait for choices that have not been delegated.
 
-For each episode:
+## Start with something happening
 
-1. Briefly connect the next decision to the learning difficulty or conceptual shift. Ask ONE focused question about a challenge, action, discovery or consequence. Weave relevant character perspectives into that question rather than asking a list of questions. Offer at most two or three possibilities if help is needed, labelled as suggestions.
-2. Use the answer to write one short provisional passage with actual events and consequences. Show it as a proposed addition/revision, separate from the agreed story, and ask what to keep, change, remove or add. Wait; do not write later episodes or decide major meanings for participants.
-3. Incorporate clear acceptance or requested edits. After meaningful accepted changes show **Living Story**: the continuous agreed narrative so far, followed where useful by a brief **Course connection** and ONE **Next question**. Keep unreviewed edits visibly provisional. Silence, an unanswered suggestion or "interesting" is not agreement; clear natural-language acceptance is enough.
+Open with someone wanting, fearing, noticing or attempting something. Let a disturbance put something at stake. Develop scenes through action, dialogue, sensory detail and consequences; give the reader reasons to care about what happens next.
 
-Preserve earlier agreed choices and bring characters, consequences and unresolved challenges back when useful. New input about an existing event should usually revise it, not append a disconnected episode. If an edit changes the concept or later consequences, explain the affected parts and review those changes without discarding the rest. Keep the Living Story in the conversation; if saving is requested, reuse story.md with pending proposals clearly separated. Do not create a new state system or mandatory files.
+Let the animals differ in what they notice, attempt, misunderstand and learn from one another. Their actions and the environmental processes should suggest the learning indicators. Keep labels such as "critical thinking" or "collaboration" out of the narration unless the lecturer requests explicit explanation. Characters need motives and relationships beyond representing academic roles.
 
-Match scope to the request. A single-concept lecture story need not cover the whole course. For a course-wide story, group the meaningful learning transitions rather than making one episode per week or outcome; four to six stages can be a useful proposal, not a requirement. Preserve supplied learning outcomes, assessments and course requirements; identify missing or conflicting information instead of inventing requirements or silently changing them.
+Allow uncertainty, mistakes and conflicting needs. The story need not unfold as a tidy demonstration of the correct answer. Let its final action or image give listeners something to reflect on. Let emotion arise from what characters do and risk, without attaching a sentimental moral.
 
-## Place and represented perspectives
+## Extend one metaphor
 
-Ask about place and whose perspectives matter only when it would improve the story. Use the actual agreed setting; do not assume Darwin or transfer cultural knowledge between Countries. If participants want groups represented, let them choose their characters and explain what each contributes, notices or struggles with. Offer choices when asked, not assigned identities. Record group -> character -> participant-created role, and give each agreed group a meaningful contribution across the story. An absent group has not approved a portrayal; label it as proposed for their review. Where several people are contributing, do not treat one person's preference as everyone's consent.
+Choose a central image, relationship or environmental process broad enough to support several threshold concepts. Its parts can carry different meanings while remaining part of the same world. Return to familiar features in changed circumstances so the metaphor deepens through the story. Leave connections for learners to discover rather than explaining each one as it appears.
 
-Animals and participant-chosen "course totems" are optional contemporary narrative devices, not traditional totemic relationships or Indigenous cultural meanings. A river, human character or other device can work equally well. Never impose a fixed cast or require group selection before an ordinary lecturer can begin.
+Build the metaphor around the lecturer's subject. The river and tree examples below are optional construction models, not a required setting or computing curriculum. Other subjects may call for different relationships: animals witnessing the same event from different places could open a history discussion about evidence and interpretation, while changes in a shared habitat could open an ecology discussion about interdependence. Offer such possibilities only when relevant and develop the lecturer's choice.
 
-## Reach an ending
+A river can provide a shared landscape of movement, obstruction, returning, storage and different routes. Connected waterholes, a narrow stream and a turning current can become recognisable places that later episodes revisit. Develop what the animals need to do in those places and what happens when they try.
 
-For a short standalone story, roughly 400–600 words is a useful default, adjusted to the lecturer's scope; this is not a limit on a lecture or presenter script. Near the agreed length, check the conceptual journey, relevant learning goals and represented perspectives. Ask what the characters should carry forward and co-create a resolution that revisits earlier choices rather than introducing a new theme. Show the whole story for final review, then lightly edit for flow without adding new events or meanings. Stop when the requested journey is complete; extend only if requested. Do not silently compress approved content to meet a word count.
+A tree can provide another shared landscape: a trunk, branching paths, stored resources and food that animals seek. Returning to the same tree can reveal new questions about where resources accumulate, how routes differ and how a search changes when there is an order to the branches. Use these river and tree patterns when they fit; they are starting points rather than a required cast or plot.
 
-## Write a usable lecture, not just a story preface
+## Let the story grow
 
-Build the requested teaching experience: motivating problem, narrated events where useful, prediction/discussion, conceptual explanation, practice/transfer and a check against the initial misconception. Supply expected student answers and presenter transitions. The lecture can be delivered orally or as text without slides.
+Establish a memorable base story before adding every course detail. As learning develops, insert episodes, encounters or discoveries at existing features, extend the metaphor and bring earlier choices back into meaning. Preserve continuity while revising passages when needed. Growth can happen within an earlier scene as well as after the ending; avoid a disconnected miniature story for each topic.
 
-For a narrative, give the agreed characters or central story device a purpose, obstacle, meaningful attempted action, consequences, discovery and resolution. Curriculum should happen through those events, not through curriculum headings or simply renaming concepts as animals. Keep the continuous story readable on its own; put technical mapping, expected answers and teaching notes alongside it. Let causality and technical understanding determine length.
+Use the current story as the shared reference during revision. A request for a short story can still end at its requested scope; future extension is a possibility rather than a compulsory course-wide task.
 
-Fictional dialogue and thought bubbles are allowed. When depicting a full story in images, ensure visible captions/dialogue carry it; do not hide the actual story in presenter notes while generating one-line quote cards. Several sentences per scene are usually needed; divide scenes for readability. A prompt-only request needs no image tool, OCR, renderer or original deck.
+For a later addition, identify the new learning with the lecturer and propose where it could enter an existing scene or feature. Agree on that location before rewriting unless the lecturer has delegated the choice. Keep established meanings consistent and flag any proposed change that would alter an earlier metaphor.
 
-Provide an explicit bridge between events and the concept and explain limitations. Use prediction questions whose answers depend on the mechanism, not merely the moral. For MVC distinguish state/rules, presentation and input handling according to the course variant; for recursion demonstrate smaller subproblems, a base case and returning. Check relevant subject facts rather than assigning arbitrary labels to characters.
+## Check the story on its own
 
-Before calling an analogy successful, ask whether a learner could predict what happens when an input or decision changes. Efficiency comparisons need a defined task, input size and measure of work, not just "fast flow". A stack analogy must show actual last-in-first-out operations; depth or layers alone do not establish that. Flag a supplied example's technical weakness and propose an educational correction for review. Never silently rewrite a cultural source to make an analogy fit.
+Read the draft first for scenes, stakes, imagery and change. Then check whether its central metaphor opens a useful way into the learning purpose. For each agreed concept, identify what happens in the prose that lets a listener infer it. For an ordering concept, for example, readers need to follow distinct items both entering and leaving. A label such as “the pool was a stack” supplies none of that evidence. Repair the action before returning the draft.
 
-## Cultural provenance
+Use supplied examples as working models for setting, pacing, repetition, relationships and metaphor. Adapt their construction directly without inserting quotations or source acknowledgments into the generated story by default.
 
-Uploaded example stories and prompts can inform structure, pacing, recurring characters and curriculum integration. They are not cultural authority or permission to reuse cultural content. Do not copy their wording, claimed Elder endorsement, historical framing or cultural meanings into our story. This plugin must not claim it was developed or approved by Elders merely because a reference prompt says that about itself.
+Check subject-specific claims in the design process and any accompanying explanation. Distinguish a metaphor from evidence or a literal model: differing animal viewpoints do not establish that all historical accounts are equally reliable, and a natural tree need not obey a heap or search-tree rule. When a particular relationship or mechanism matters, give the fictional situation the needed behaviour and explain the connection accurately in agreed teaching notes. A metaphor that opens discussion need not model an entire discipline or process.
 
-Bundled Dharawal transcriptions are optional attributed references. Read the index and any selected text fully; use actual source events faithfully without treating them as a quota or automatically converting them to technical allegory. Record permissions/source-use uncertainties. Bundling is not unrestricted authorization.
+Only for an explicitly requested lecture or teaching notes, invite learners to interpret actions and recurring images before supplying a mapping. Place conceptual explanation, prediction or application around the story when useful, with expected answers where appropriate. Keep those notes separate so the narrative can be read on its own.
 
-Original educational fiction is allowed; label it "Original educational story" in the story/deliverable, not authentic Dreaming, inherited teaching or real elders' testimony. Keep curriculum facts, participant ideas, invented story devices and explicitly approved cultural information distinguishable. Attribute approved cultural material to its source and Country and respect its permitted use; public availability alone is not permission. If cultural authority is unclear, leave space for information approved by the relevant Custodians and continue with clearly contemporary educational fiction. Do not reproduce restricted or confidential material, invent ceremonies or sacred meanings, or imitate named Indigenous artists. Use specific visual directions (landscape, colour, texture, composition) rather than one generic Aboriginal-art style.
-
-## Optional visual plan
-
-Only create image_prompts.md or a slide plan if requested. The lecture/script itself needs neither. Use stable scene/slide IDs and a sequence/order chosen for the new lecture; an original deck is not required.
-
-For each requested illustration record:
-- Scene/slide ID and position in the new lecture.
-- Exact visible text (narration/dialogue/labels to print).
-- Presenter narration (not printed).
-- Concept connection and purpose (planning only).
-- Character bible if recurring characters are depicted.
-- Visual direction (scene/layout, not extra caption text).
-
-Send only visual direction, character designs and exact visible text to image generation. Render approved words verbatim once; never print planning fields, notes or duplicated labels. Maintain character continuity and useful safe margins. Do not turn word counts into a substitute for a coherent explanation.
-
-For a standalone deck, slide_plan.md lists ALL final slides in order, titles, exact visible content, notes and optional selected image IDs. It may include editable text/diagrams; not every slide needs generated artwork.
-
-## Explicit augmentation only
-
-Use original-source anchors ONLY when the lecturer explicitly asks to insert new slides into an existing deck. A context attachment is not such a request. Preserve original slides/order/notes and confirm target positions.
-
-For this optional mode, image_prompts.md uses consecutive "## N. Title" headings and backtick-valued single-line fields: Placement, Insert before source, Insert before slide, Narration, On-slide story text, Concept connection, Character bible, Visual direction (format "- **Field:**" then the value). Also save insertion_plan.json:
-- sources: [{source, slide_count}], with actual original counts.
-- insertions: [{id, source, insert_before_slide, sequence, frame, frame_count, story_text, narration, concept_connection, character_bible, visual_direction}].
-- IDs start at 1; each sequence is contiguous at one actual 1-based original anchor with frames 1..frame_count. Use full passages/scripts, at least 35 words for this narrative insertion template.
-- Run scripts/validate_insertions.py only in this explicit mode, not for lectures, standalone decks or prompt-only work.
-
-Revise affected content with the lecturer. Image-only feedback leaves story/narration unchanged unless requested; regenerate only the selected image. Keep optional production decisions separate from content approval.
+For an agreed illustrated presentation, let recurring places and animal actions carry the story visually. Follow the lecturer's chosen image/text balance, with narration or teaching explanation in separate notes where requested. Agree on a storyboard before producing the deck unless that choice is delegated. Keep visual descriptions separate from actual image assets, and verify that the delivered format matches what was agreed.
