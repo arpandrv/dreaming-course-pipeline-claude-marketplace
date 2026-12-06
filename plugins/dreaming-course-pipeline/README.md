@@ -3,10 +3,10 @@
 Start with `/dreaming-course-pipeline:dreaming-course` in Claude Code. Describe your students and the concept they find difficult. The plugin walks through seven choices, one question at a time, and reuses any details you already provided. You can also request an immediate draft and delegate particular choices.
 
 ```text
-/dreaming-course-pipeline:dreaming-course I teach first-year computing. Help me build a read-aloud story about stacks and queues. I have a river in Canberra in mind.
+/dreaming-course-pipeline:dreaming-course Help me develop a teaching story. Ask what I want learners to understand and where I want the story to take place.
 ```
 
-The skill asks about the learning purpose, the specific place, the shared metaphor, animal responses, future additions, the format and the story plan. The finished prose should show every agreed concept through an action and its consequence. If you say the queue is missing, the skill revises the scene so a listener can follow the order in which things enter and leave.
+The skill asks about the learning purpose, the specific place, the shared metaphor, animal responses, future additions, the format and the story plan. The finished prose should show every agreed concept through an action and its consequence. If an agreed concept is missing, the skill revises the scene so a listener can infer it from what happens.
 
 A story normally includes simple icon-style illustrations where image generation is available. You can request text only. Teaching notes, lecture material and slides are separate choices. The story ends on an action, consequence or image that leaves room for reflection.
 
@@ -24,4 +24,4 @@ Use the main skill for story planning and revisions. The plugin also provides he
 
 ## Verification
 
-The [dialogue scenarios](tests/dialogue-scenarios.md) cover planning, drafts and revision, including the river example. Run the existing helper tests from the repository root with `python -m unittest discover -s tests`.
+The [dialogue scenarios](tests/dialogue-scenarios.md) cover planning, drafts and revision. Run the existing helper tests from the repository root with `python -m unittest discover -s tests`.

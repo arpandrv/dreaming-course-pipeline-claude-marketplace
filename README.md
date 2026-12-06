@@ -30,4 +30,4 @@ plugins/dreaming-course-pipeline/
   README.md                              # plugin-specific documentation
 ```
 
-The storyteller and its writing guide match [Codex 0.5.0](https://github.com/arpandrv/dreaming-course-pipeline-marketplace/tree/e9877fb37e6320ee0fd33a83f973c7310fb5fc83/plugins/dreaming-course-pipeline). Claude also includes optional helpers for files, illustrations and PowerPoint.
+The storyteller and its writing guide match [Codex](https://github.com/arpandrv/dreaming-course-pipeline-marketplace/tree/main/plugins/dreaming-course-pipeline). Claude also includes optional helpers for files, illustrations and PowerPoint.
