@@ -8,7 +8,7 @@ Start with `/dreaming-course-pipeline:dreaming-course` in Claude Code. Describe 
 
 The skill asks about the learning purpose, the specific place, the shared metaphor, animal responses, future additions, the format and the story plan. The finished prose should show every agreed concept through an action and its consequence. If an agreed concept is missing, the skill revises the scene so a listener can infer it from what happens.
 
-A story normally includes simple icon-style illustrations where image generation is available. You can request text only. Teaching notes, lecture material and slides are separate choices. The story ends on an action, consequence or image that leaves room for reflection.
+A story normally ends with a separate set of illustration prompts. Each scene has its own copyable text block, ready to paste into your preferred image tool. The default visual style is simple icons. You can request text only. Teaching notes, lecture material and slides are separate choices. The story ends on an action, consequence or image that leaves room for reflection.
 
 ## Install or update
 
@@ -20,7 +20,9 @@ claude plugin update dreaming-course-pipeline@dreaming-course-pipeline-marketpla
 
 ## Optional helpers
 
-Use the main skill for story planning and revisions. The plugin also provides helpers for saving and organising files, reading source materials, checking local tools, planning lectures, revising illustrations and exporting PowerPoint. For example, use `/dreaming-course-pipeline:dreaming-course-build-pptx` when you want a deck from an agreed plan. The teaching conversation needs no Python or Office installation.
+Use the main skill for story planning and revisions. The plugin also provides helpers for saving and organising files, reading source materials, checking local tools, planning lectures, revising illustration prompts and exporting PowerPoint. For example, use `/dreaming-course-pipeline:dreaming-course-build-pptx` when you want a deck from an agreed plan. The teaching conversation needs no Python or Office installation.
+
+To request prompts directly for an existing story, select `dreaming-course-generate-images` and tell it which scenes to use. The existing skill name still works in installed copies after an update.
 
 ## Verification
 

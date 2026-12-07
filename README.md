@@ -1,6 +1,6 @@
 # Dreaming Course Pipeline — Claude Code Marketplace
 
-This repository is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) containing the **Dreaming Course Pipeline** plugin. The main skill guides lecturers through seven steps to develop an illustrated teaching story.
+This repository is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) containing the **Dreaming Course Pipeline** plugin. The main skill guides lecturers through seven steps to develop a teaching story and write copyable prompts for its illustrations.
 
 The plugin itself lives in [`plugins/dreaming-course-pipeline`](./plugins/dreaming-course-pipeline) — see that folder's [README](./plugins/dreaming-course-pipeline/README.md) for what it does.
 
@@ -30,4 +30,4 @@ plugins/dreaming-course-pipeline/
   README.md                              # plugin-specific documentation
 ```
 
-The storyteller and its writing guide match [Codex](https://github.com/arpandrv/dreaming-course-pipeline-marketplace/tree/main/plugins/dreaming-course-pipeline). Claude also includes optional helpers for files, illustrations and PowerPoint.
+The story walkthrough is shared with [Codex](https://github.com/arpandrv/dreaming-course-pipeline-marketplace/tree/main/plugins/dreaming-course-pipeline). The Claude plugin provides illustration prompts and includes optional helpers for files and PowerPoint.

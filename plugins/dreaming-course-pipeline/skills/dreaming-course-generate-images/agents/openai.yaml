@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Illustrate Story"
-  short_description: "Illustrate and revise requested teaching scenes"
-  default_prompt: "Use $dreaming-course-generate-images to illustrate the reviewed scenes I requested, without automatically building a deck."
+  display_name: "Dreaming Course: Illustration Prompts"
+  short_description: "Write copyable prompts for story illustrations"
+  default_prompt: "Use $dreaming-course-generate-images to write a separate copyable image prompt for each selected scene."
 
 policy:
   allow_implicit_invocation: false

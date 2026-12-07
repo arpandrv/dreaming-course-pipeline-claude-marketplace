@@ -1,28 +1,12 @@
 ---
 name: dreaming-course-generate-images
-description: Generate or revise requested illustrations for a lecturer-reviewed story or lecture, without requiring an uploaded deck or automatically creating a PowerPoint.
+description: Write and revise copyable image prompts for scenes from a teaching story or lecture.
 ---
 
-# Optional illustrations and image review
+# Write illustration prompts
 
-Read ../../references/pipeline-contract.md and ../../references/teaching-story.md. Follow [the main skill](../dreaming-course/SKILL.md) for output selection. An ordinary story includes simple icon-style illustrations when generation is available. Honour a different style or a text-only request. A prompt-only request ends with prompts.
+Use the current story or the scenes the lecturer selected. If no story, scene or visual brief has been supplied, ask which material to illustrate. Produce text prompts even when an image-generation tool is available. Never invoke an image generator or claim artwork has been created.
 
-Use the user's available image-generation capability and applicable instructions. If unavailable, provide the requested prompts or report the image-specific limitation; do not stop teaching discussion or install unrelated plugins.
+For each selected scene, put a short scene label above its own plain-text code block. Write a standalone prompt the lecturer can paste into an image tool. Describe the setting, the characters, the action and the visual style. Repeat the details needed to keep recurring characters and places recognisable. Default to simple, stylised icons and follow any style the lecturer specifies. Include visible lettering only if requested. Base the visual details on the agreed story and avoid invented cultural symbolism.
 
-## Generate the requested scenes
-
-Use the story being delivered or the scenes selected by the lecturer. For prose revisions, update an existing illustration only if the change affects it. Illustrate the agreed events and recurring roles; do not substitute a new plot, invented cultural symbolism or decorative slogans. Use standalone scene order unless explicit deck augmentation was requested. Original anchors and insertion_plan.json apply only to that optional mode.
-
-Send only visual direction, character designs and exact visible text to generation. Do not send the entire blueprint as printable instructions: presenter notes, source identifiers, pedagogical rationale and placement are metadata. Keep narrative prose in the accompanying story. Include visible text in an illustration only when requested. Repeat stable character descriptions or use supported reference images.
-
-Save candidates in one images/ folder (reuse an existing project's 04_images/ if present), named scene_001.png or existing stable IDs. Inspect text, meaning, clipping, continuity and requested changes. Use existing image inspection first, Pillow for dimensions if needed, OCR only when genuinely useful. Read ../dreaming-course-preflight/SKILL.md only for missing tools required by a specific check.
-
-Maintain image_manifest.md with scene IDs, prompt reference, current candidate and review status. Agent technical QA is not professor approval. Use bounded retries for generation failures.
-
-## Revise with the lecturer
-
-Deliver scenes in story order. Let the lecturer initiate further revisions. For a revision, inspect the current image, original production prompt and feedback. Update only that prompt, preserve unchanged story text/narration/scene placement and recreate just that image. Save new_scene_001.png, new1_scene_001.png, etc. using the same naming family as its original. Keep previous versions and update the manifest's selected file. Review again.
-
-If a revision changes the teaching meaning, bring that change back to the lecturer. Record acceptance and any limitations.
-
-Do not automatically build a PPTX when images are accepted. If the lecturer specifically requested a PowerPoint and approves these images for it, read ../dreaming-course-build-pptx/SKILL.md; otherwise deliver the images and return to the teaching conversation.
+For a story with prompts, put the prompts after the complete narrative. For prompts alone, return just the labelled blocks. A request for prose alone omits the prompts. When revising, return only the affected prompts with their original scene labels unless the lecturer asks for the full set.

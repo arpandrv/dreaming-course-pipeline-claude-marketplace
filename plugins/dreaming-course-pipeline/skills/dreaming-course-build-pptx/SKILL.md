@@ -5,7 +5,7 @@ description: Create an explicitly requested PowerPoint from a reviewed lecturer-
 
 # Optional PowerPoint output
 
-Read ../../references/pipeline-contract.md. Require an explicit PowerPoint request and reviewed lecture content/slide plan. No source deck, processed-files flag or generated images are mandatory. Images, if used, must be the reviewed current candidates.
+Read ../../references/pipeline-contract.md. Require an explicit PowerPoint request and reviewed lecture content/slide plan. Use approved artwork supplied by the lecturer if available. For planned illustrations without artwork, provide labelled prompts separately and identify the relevant slides. Do not generate images or present prompts as finished artwork.
 
 Use ../dreaming-course-preflight/SKILL.md only for the actual missing assembly/QA tools. Read ../../references/powerpoint-rendering.md and ../../references/execution-permissions.md when rendering.
 

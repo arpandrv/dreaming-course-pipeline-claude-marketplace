@@ -14,7 +14,7 @@
       "source": "./plugins/dreaming-course-pipeline",
       "description": "Build and revise teaching stories through a seven-step conversation. Use a named place, a shared metaphor and observable events to carry the lecturer’s chosen concepts.",
       "displayName": "Dreaming Course Pipeline",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "author": {
         "name": "Dreaming Course Pipeline contributors"
       },
